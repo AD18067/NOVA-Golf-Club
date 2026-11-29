@@ -919,6 +919,7 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
         .next .ss-info p{max-width:none;margin:0 0 14px;flex:none}
         .next .ss-info h3{margin:8px 0 14px}
         .next .ss-info .next-soon{display:inline-block;margin-top:auto}
+        .next .ss-closed{background:transparent!important;border:1.5px solid rgba(255,255,255,.45)!important;color:#fff!important;cursor:default}
         @media(max-width:760px){.next .ss-info .next-soon{margin-top:6px}}
         .next .ss-pay{border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:16px 18px;background:rgba(255,255,255,.04)}
         .next .ss-pay h4{margin:0 0 10px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);font-weight:700}
@@ -937,11 +938,11 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
         </style>
         <div class="ss-grid">
           <div class="ss-info">
-            <span class="eyebrow">Next up</span>
+            <span class="eyebrow">Just played</span>
             <h3>Swing &amp; Sip<br><span class="ss-sub">Nova Golf Club x Nova Startup Club</span></h3>
             <p>Sunday 29 November, Clube de Golf do Estoril. Choose one of two activities: play nine holes on the Blue course at 2pm, with a startup challenge along the way, or join the beginner class with a golf professional at 3pm. Drinks afterwards, together.</p>
             <p>Friends from outside Nova SBE are welcome.</p>
-            <a class="next-soon" href="https://forms.cloud.microsoft/e/Lc2Mw6xQKZ" target="_blank" rel="noopener">Sign up →</a>
+            <span class="next-soon ss-closed" aria-disabled="true">Sign-ups closed</span>
           </div>
           <div class="ss-pay" aria-label="What you pay">
             <h4>What you pay</h4>
@@ -1167,6 +1168,7 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
     #events .tk-sum{margin:-4px 0 0;color:#B9D6C4;font-size:.82rem;min-height:1.2em}
     #events .tk-close{margin:0;text-align:center;font-weight:700;font-size:.85rem;letter-spacing:.06em;color:#fff;background:rgba(216,177,62,.18);border:1px solid rgba(216,177,62,.5);border-radius:6px;padding:7px 10px}
     #events .tk-go{display:block;text-align:center;background:var(--acc,#D8B13E);color:#1C1A06!important;font-weight:700;text-decoration:none;padding:12px 16px;border-radius:6px;transition:transform .2s,background .2s}
+    #events .tk-go-off,#events .tk-go-off:hover{background:transparent!important;border:1.5px solid rgba(255,255,255,.4);color:#fff!important;transform:none!important;cursor:default}
     #events .tk-go:hover{background:#E4C25A;transform:translateX(3px)}
     #events .tk-shine{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.12),transparent 45%)}
     #events .tk-past{margin-top:16px;display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;background:#fff;border:1px solid rgba(4,54,29,.12);border-radius:12px;overflow:hidden;padding-right:20px}
@@ -1199,7 +1201,7 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
         <div class="tk-main">
           <div class="tk-poster" role="img" aria-label="Swing and Sip with Nova Startup Club poster, Estoril, 29 November"></div>
           <div>
-            <span class="tk-k">Next up · Sunday 29 November · Open to all</span>
+            <span class="tk-k">Played · Sunday 29 November · Sign-ups closed</span>
             <h3>Swing &amp; Sip<span>Nova Golf Club x Nova Startup Club</span></h3>
             <p class="tk-meta">Clube de Golf do Estoril. 9 holes on the Blue course at 2pm, or a 90-minute beginner class at 3pm. During the round, each flight of four makes startup decisions with a fictional €1M, and the highest balance wins the "Series A" cheque and prizes.</p>
             <p class="tk-meta">Drinks afterwards. Friends from outside Nova SBE are welcome.</p>
@@ -1224,8 +1226,8 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
           </div>
           <div class="tk-total"><span>You pay</span><b id="tkTotal">€19</b></div>
           <p class="tk-sum" id="tkSum">9 holes, your own clubs</p>
-          <p class="tk-close">Sign-ups close today, Friday 27 November</p>
-          <a class="tk-go" href="https://forms.cloud.microsoft/e/Lc2Mw6xQKZ" target="_blank" rel="noopener">Sign up →</a>
+          <p class="tk-close">Sign-ups are closed. Thank you to everyone who played.</p>
+          <span class="tk-go tk-go-off" aria-disabled="true">Sign-ups closed</span>
         </div>
         <div class="tk-shine" aria-hidden="true"></div>
       </article></div>
@@ -1762,7 +1764,7 @@ h1,h2,h3,h4,.display,.mark-text,.record .n{font-weight:700!important}
       <p style="margin-top:14px;color:#25402F">We book as a group, provide clubs and organise the coaching ourselves, so students pay less than the normal price.</p></div>
     <div class="cost-venue rv"><h3 class="cost-place">At Jamor</h3><span class="cost-when">Swing &amp; Sip, spring 2026</span></div>
     <div class="cost-grid rv"><article class="cost"><header><h3>Beginner class</h3><p>About 90 minutes with a coach, clubs included</p></header><div class="cost-row"><span>Group lesson at Jamor, 45 min</span><b>€17.50</b></div><div class="cost-row us"><span>Our beginner class</span><b>€15</b></div><p class="cost-note">Twice as long, for less</p></article><article class="cost"><header><h3>9 holes</h3><p>Centro Nacional de Formação de Golf Jamor</p></header><div class="cost-row"><span>Normal price</span><b>€24</b></div><div class="cost-row us"><span>With Nova Golf Club</span><b>€19</b></div><p class="cost-note">About 20% less</p></article><article class="cost"><header><h3>Clubs for the round</h3><p>If you don't have your own</p></header><div class="cost-row"><span>Hire clubs at our events</span><b>€15</b></div><div class="cost-row us"><span>Shared between two</span><b>€7.50</b></div><p class="cost-note">Each player pays half</p></article></div>
-    <div class="cost-venue rv"><h3 class="cost-place">At Clube de Golf do Estoril</h3><span class="cost-when">Swing &amp; Sip, Sunday 29 November · <a href="https://forms.cloud.microsoft/e/Lc2Mw6xQKZ" target="_blank" rel="noopener">Sign up →</a></span></div>
+    <div class="cost-venue rv"><h3 class="cost-place">At Clube de Golf do Estoril</h3><span class="cost-when">Swing &amp; Sip, Sunday 29 November · sign-ups closed</span></div>
     <div class="cost-grid rv"><article class="cost"><header><h3>Beginner class</h3><p>90 minutes with a golf professional, clubs included</p></header><div class="cost-row"><span>Hire clubs alone, normally</span><b>€45</b></div><div class="cost-row us"><span>Our class, clubs included</span><b>€20</b></div><p class="cost-note">Try every part of the game in 90 minutes</p></article><article class="cost"><header><h3>9 holes, Blue course</h3><p>Clube de Golf do Estoril, Sunday 29 November</p></header><div class="cost-row"><span>Normal weekend price</span><b>€25</b></div><div class="cost-row us"><span>With Nova Golf Club</span><b>€19</b></div><p class="cost-note">€6 less, no membership needed</p></article><article class="cost"><header><h3>Clubs for the round</h3><p>If you don't have your own</p></header><div class="cost-row"><span>Hire clubs, per set</span><b>€45</b></div><div class="cost-row us"><span>Shared between two</span><b>€22.50</b></div><p class="cost-note">Each player pays half</p></article></div>
     <div class="cost-how rv">
       <div><b>We book as a group</b><p>Booking for the whole club gets a better rate than one student booking alone.</p></div>

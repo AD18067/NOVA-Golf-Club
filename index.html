@@ -2469,9 +2469,9 @@ catch(err){
 </style>
 <style id="phone-css">
 /* PHONE TIDY (28 Dec 2026): phones and small tablets only */
+/* past events, all screens: cards finish their slide-in, so they sit where they should */
+.js #events .tl.anim .tl-item.in .tl-card{transform:none}
 @media(max-width:860px){
-  /* past events: cards finish their slide-in, so they sit where they should */
-  .js #events .tl.anim .tl-item.in .tl-card{transform:none}
   #events .tl + p{margin-top:24px!important}
 }
 @media(max-width:760px){

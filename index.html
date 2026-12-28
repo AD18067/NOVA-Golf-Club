@@ -2467,4 +2467,35 @@ catch(err){
   #home .next p{max-width:none}
 }
 </style>
+<style id="phone-css">
+/* PHONE TIDY (28 Dec 2026): phones and small tablets only */
+@media(max-width:860px){
+  /* past events: cards finish their slide-in, so they sit where they should */
+  .js #events .tl.anim .tl-item.in .tl-card{transform:none}
+  #events .tl + p{margin-top:24px!important}
+}
+@media(max-width:760px){
+  /* number boxes: no stray inner lines */
+  .record > div{padding:20px 18px}
+  .record > div > div{border:none!important;padding:0}
+  .record > div > .k{margin-top:8px;font-size:.74rem;letter-spacing:.1em}
+  /* flashback labels */
+  #events .fl-stats span{display:block;line-height:1.35;margin-top:6px;letter-spacing:.06em}
+  #events .fl-stats div{padding:12px 10px}
+  /* bigger tap areas for text links */
+  .card .go,.pcard .go,.tcard .go,.tourney .go{min-height:44px;display:inline-flex;align-items:center;font-size:.9rem;margin-bottom:-12px}
+  .pcard .go{margin-top:-8px}
+  .dept-grid .person a{display:inline-flex;align-items:center;min-height:44px;margin:2px 0 -12px;padding-right:18px;font-size:.86rem}
+  #events .tl-link{min-height:44px;display:inline-flex;align-items:center;margin-bottom:-10px}
+  footer .legal a{padding:9px 0}
+  footer .legal{row-gap:0}
+  /* small labels up to a readable size */
+  .dept-grid .person .role,.pcard .cat{font-size:.74rem;letter-spacing:.06em;line-height:1.35}
+  .dept-seats,.team-stats span,.fx-head,.fx-sea,.fx-pill,.tag,footer h4,.tcard .cat{font-size:.74rem;letter-spacing:.1em}
+  .team-stats span{letter-spacing:.05em}
+  .dept-grid .person.head .badge::after{font-size:.7rem;letter-spacing:.08em}
+  /* legal pages: space after the intro line */
+  .band > .rv:has(> h1) + .prose{margin-top:22px}
+}
+</style>
 </html>
